@@ -26,6 +26,7 @@ Download the Warcraft 3 installer from Blizzard. Run it in the same wineprefix a
 
 
 Step 3
+
 You will get a choice to sign in using Battle.net or use a CD key.
 
 
@@ -36,4 +37,6 @@ If you choose to sign in the login form will require you to move the window to u
 
 
 Step 4 
+
+
 Hopefully Warcraft 3 should start with little issue and you should be able to play.
