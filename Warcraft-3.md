@@ -1,10 +1,11 @@
 # Description
 The latest version of Warcraft 3 from Blizzard's website. Not the CD version.
 
-# Performance
+# Features
 Battle.net online works.
 
-# Issues
+# Unfixable Issues
+None
 
 # Dependencies
 Battle.net installed in the same Wineprefix
