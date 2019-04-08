@@ -1,7 +1,10 @@
+# Description
+The lastest Hearthstone release on Battle.net
+
 # Performance
 ...
 
-# Limitations
+# Issues
 ...
 
 # Dependencies
